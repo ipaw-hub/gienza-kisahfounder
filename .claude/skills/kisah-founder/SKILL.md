@@ -60,9 +60,10 @@ Tulis 5 kandidat hook dengan formula yang berbeda-beda, memakai aturan dan formu
 python3 ~/.claude/skills/yt-script/hookscore.py --hook "<hook>"
 ```
 
-Alat ini dibuat untuk bahasa Inggris, jadi skornya hanya indikasi untuk hook berbahasa Indonesia.
-Nilai juga hook versi terjemahan Inggrisnya, lalu catat skor keduanya. Taruh tabel kandidat di
-bagian atas `script.md` dan pilih satu sebagai default.
+Alat ini dibuat untuk bahasa Inggris, jadi yang dinilai adalah terjemahan Inggris setiap hook,
+dan skornya hanya indikasi. Tulis tabel kandidat dan pilihan default di `hooks.md`, **bukan** di
+`script.md`. `script.md` hanya berisi teks yang diucapkan beserta penandanya, karena checker
+menghitung durasi dari file itu. Jangan menempelkan output checker ke `script.md`.
 
 ## 4. Script
 

@@ -115,6 +115,23 @@ class Check(unittest.TestCase):
     def test_empty_factcheck_fails_all_refs(self):
         self.assertTrue(any("S1" in f.message for f in fails(check(make_script(4, 80, 1200), ""))))
 
+    def test_metadata_table_and_fence_not_counted(self):
+        meta = "| # | Hook | Skor |\n|---|---|---|\n| 1 | satu dua tiga | 61 |\n\n```\nTotal: 1541 kata\nLOLOS\n```\n"
+        self.assertEqual(count_words(meta + "halo dunia"), 2)
+
+    def test_annotated_myth_status_warns(self):
+        fc = FC.replace("| mitos |", "| mitos (dibantah di SHORT 1) |")
+        s = make_script(4, 80, 1200) + "bukan [S2]\n"
+        self.assertTrue(any("S2" in f.message for f in warns(check(s, fc))))
+
+    def test_annotated_status_parsed_to_keyword(self):
+        fc = FC.replace("| terverifikasi |", "| terverifikasi (sumber pers) |")
+        self.assertEqual(parse_factcheck(fc)[1], "terverifikasi")
+
+    def test_unknown_status_fails(self):
+        fc = FC.replace("| terverifikasi |", "| belum dicek |")
+        self.assertTrue(any("S1" in f.message and "status" in f.message for f in fails(check(make_script(4, 80, 1200), fc))))
+
     def test_unclosed_short_reported_by_check(self):
         s = make_script(4, 80, 1200) + "[SHORT 5 | x]\nhalo\n"
         self.assertTrue(any("SHORT 5" in f.message for f in fails(check(s, FC))))

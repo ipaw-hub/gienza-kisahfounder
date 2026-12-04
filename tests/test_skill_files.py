@@ -5,7 +5,7 @@ import unittest
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 SKILL = os.path.join(ROOT, ".claude", "skills", "kisah-founder", "SKILL.md")
 TEMPLATE = os.path.join(ROOT, "episodes", "_template")
-TEMPLATE_FILES = ["factcheck.md", "script.md", "shorts.md", "package.md", "seo.md"]
+TEMPLATE_FILES = ["factcheck.md", "hooks.md", "script.md", "shorts.md", "package.md", "seo.md"]
 
 
 def read(path):
@@ -35,6 +35,9 @@ class SkillFiles(unittest.TestCase):
         text = read(os.path.join(TEMPLATE, "script.md"))
         for marker in ["[SHORT 1 |", "[/SHORT 1]", "[VISUAL:", "[S1]"]:
             self.assertIn(marker, text)
+
+    def test_template_script_has_no_hook_table(self):
+        self.assertNotIn("Kandidat hook", read(os.path.join(TEMPLATE, "script.md")))
 
     def test_voice_uses_saya_kalian(self):
         self.assertIn("saya/kalian", read(os.path.join(ROOT, "voice.md")).lower())

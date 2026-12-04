@@ -51,6 +51,10 @@ sinilah..."). Setiap bagian ditutup dengan alasan untuk tetap menonton bagian be
   - Sebarkan blok-blok ini: minimal satu di bagian 0–2, satu di 3–4, dan satu di bagian 5.
 - `[VISUAL: ...]`: saran B-roll, foto arsip, grafik, atau teks di layar untuk editor.
 - `[Sn]`: rujukan ke baris Sn di `factcheck.md`. Penanda tidak diucapkan.
+- Selain judul dan komentar `<!-- -->`, `script.md` hanya berisi teks yang diucapkan. Kandidat hook
+  ditaruh di `hooks.md`. Checker mengabaikan heading, tabel, blok kode, dan komentar.
+- Riset disebut dengan nama penelitinya dan apa yang diteliti ("riset Madsen dan Desai terhadap
+  industri peluncuran roket"), bukan sekadar "riset lain menemukan".
 
 ## Aturan fakta
 

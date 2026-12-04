@@ -1,14 +1,6 @@
 # Kisah Founder — <Nama Founder>
 
-## Kandidat hook
-
-| # | Hook | Formula | Skor hookscore |
-|---|---|---|---|
-| 1 | <hook> | <formula> | <skor> |
-
-Dipilih: #1
-
----
+<!-- Hook dan skornya ada di hooks.md. File ini hanya berisi teks yang diucapkan. -->
 
 ## 0. Cold open
 [VISUAL: <foto arsip>]

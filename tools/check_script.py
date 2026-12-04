@@ -17,6 +17,7 @@ SHORTS_MIN = 4
 SHORTS_MAX = 5
 BACKREF = ["tadi", "nah", "karena itu", "makanya", "seperti yang", "sebelumnya", "jadi"]
 BACKREF_WINDOW = 15
+STATUSES = ("terverifikasi", "diperdebatkan", "mitos")
 
 OPEN_RE = re.compile(r"\[SHORT\s+(\d+)\s*\|\s*([^\]]*)\]")
 CLOSE_RE = re.compile(r"\[/SHORT\s+(\d+)\s*\]")
@@ -43,8 +44,11 @@ def _normalize(text: str) -> str:
 
 
 def _spoken(text: str) -> str:
+    """Teks yang diucapkan: tanpa heading, komentar, tabel, blok kode, dan penanda [..]."""
     text = re.sub(r"<!--.*?-->", " ", _normalize(text), flags=re.S)
-    text = "\n".join(line for line in text.split("\n") if not line.lstrip().startswith("#"))
+    text = re.sub(r"^```.*?^```[^\n]*$", " ", text, flags=re.S | re.M)
+    text = "\n".join(line for line in text.split("\n")
+                     if not line.lstrip().startswith(("#", "|")))
     return re.sub(r"\[[^\]]*\]", " ", text)
 
 
@@ -94,7 +98,8 @@ def parse_factcheck(text: str) -> dict[int, str]:
         if len(cells) >= 2:
             m = re.fullmatch(r"S(\d+)", cells[0])
             if m:
-                out[int(m.group(1))] = cells[-1].lower()
+                status = re.match(r"\s*(terverifikasi|diperdebatkan|mitos)\b", cells[-1].lower())
+                out[int(m.group(1))] = status.group(1) if status else cells[-1].lower()
     return out
 
 
@@ -131,6 +136,9 @@ def check(script: str, factcheck: str, wpm: int = WPM) -> list[Finding]:
     for n in sorted(parse_refs(script)):
         if n not in facts:
             findings.append(Finding("FAIL", f"S{n}: sumber tidak ditemukan di factcheck"))
+        elif facts[n] not in STATUSES:
+            findings.append(Finding("FAIL", f"S{n}: status '{facts[n]}' tidak dikenal, "
+                                            f"pakai terverifikasi/diperdebatkan/mitos"))
         elif facts[n] == "mitos":
             findings.append(Finding("WARN", f"S{n}: berstatus mitos, pastikan script membantahnya"))
     return findings
