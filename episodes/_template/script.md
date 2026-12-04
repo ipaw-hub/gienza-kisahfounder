@@ -6,7 +6,7 @@
 [VISUAL: <foto arsip>]
 [SHORT 1 | <judul short>]
 <hook, berdiri sendiri> [S1]
-Pelajarannya: <satu pelajaran yang bisa langsung dipakai>
+<kalimat penutup yang menyambungkan cerita ke bisnis penonton, tanpa label "Pelajarannya:">
 [/SHORT 1]
 
 ## 1. Sebelum terkenal
