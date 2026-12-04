@@ -3,7 +3,7 @@
 Disalin persis dari `script.md`. Penanda [Sn] tidak diucapkan dan tidak perlu ditampilkan.
 
 ## SHORT 1 | Honda memang ditolak Toyota, tapi bukan seperti yang kalian kira
-Bagian: 0. Cold open · 80 kata · ~34 dtk
+Bagian: 0. Cold open · 101 kata · ~43 dtk
 Teks di layar (3 detik pertama): HONDA DITOLAK TOYOTA?
 
 Kalian pernah dengar cerita Soichiro Honda ditolak kerja di Toyota? Katanya ia melamar sebagai
@@ -11,10 +11,12 @@ insinyur, gagal wawancara, lalu pulang dan bikin motor sendiri. [S12] Cerita itu
 sejarah resmi Honda maupun ensiklopedia yang saya cek. Tapi Toyota memang pernah menolak Honda.
 Yang ditolak bukan orangnya, melainkan produknya. Dari 50 piston ring buatan pabriknya yang
 diuji Toyota, cuma 3 yang lolos. [S5] Reaksinya: di usia sekitar 30 tahun, sebagai pemilik
-pabrik, ia duduk di kelas malam untuk belajar kenapa produknya gagal. [S6]
+pabrik, ia duduk di kelas malam untuk belajar kenapa produknya gagal. [S6] Pelajarannya: cerita
+sukses yang viral sering dipotong bagian pentingnya. Sebelum kalian meniru seseorang, cari tahu
+dulu apa yang sebenarnya ia lakukan.
 
 ## SHORT 2 | 47 dari 50 produknya ditolak. Ini yang ia lakukan
-Bagian: 2. Titik terendah · 71 kata · ~30 dtk
+Bagian: 2. Titik terendah · 87 kata · ~37 dtk
 Teks di layar (3 detik pertama): 47 DARI 50 DITOLAK
 
 Bayangkan kalian kirim 50 produk ke calon pelanggan terbesar kalian, dan 47 dikembalikan karena
@@ -22,21 +24,23 @@ tidak memenuhi standar. Itu yang dialami Soichiro Honda dengan piston ring buata
 yang diuji Toyota, cuma 3 yang lolos. [S5] Reaksinya tidak biasa. Di usia sekitar 30 tahun,
 sudah jadi pemilik pabrik, ia duduk di kelas malam sekolah teknik untuk belajar metalurgi. Tanpa
 ijazah, cuma untuk paham kenapa produknya gagal. [S6] Beberapa tahun kemudian, Toyota jadi
-pelanggannya. [S7]
+pelanggannya. [S7] Pelajarannya: anggap penolakan pelanggan sebagai data. Cari tahu persis apa
+yang kurang, lalu perbaiki di situ.
 
 ## SHORT 3 | Orang di balik Honda yang jarang diceritakan
-Bagian: 3. Titik balik · 77 kata · ~33 dtk
+Bagian: 3. Titik balik · 85 kata · ~36 dtk
 Teks di layar (3 detik pertama): 50.000 SURAT
 
 Soichiro Honda jago bikin mesin, tapi bukan jago jualan. Tahun 1949, ia bertemu Takeo Fujisawa,
 dan Fujisawa masuk mengurus uang dan penjualan. [S16] Langkah Fujisawa yang paling terkenal
 terjadi tahun 1952. Ia menulis surat ke lebih dari 50 ribu toko sepeda di seluruh Jepang,
 menawarkan mesin Honda. Hasilnya, terbentuk jaringan sekitar 15 ribu toko. [S17] Pembagian
-tugasnya jelas: Honda di pabrik, Fujisawa di pasar. Kalau kalian jago bikin produk tapi
-lemah di penjualan, cari orang yang menutup kekurangan itu.
+tugasnya jelas: Honda di pabrik, Fujisawa di pasar. Pelajarannya: kalau kalian jago bikin
+produk tapi lemah di penjualan, cari orang yang menutup kekurangan itu, dan bagi perannya
+sejelas Honda dan Fujisawa.
 
 ## SHORT 4 | Rencana Honda di Amerika sebagian salah. Ini yang menyelamatkannya
-Bagian: 4. Langkah yang membuatnya besar · 96 kata · ~41 dtk
+Bagian: 4. Langkah yang membuatnya besar · 110 kata · ~47 dtk
 Teks di layar (3 detik pertama): RENCANA YANG SALAH
 
 Tahun 1959, Honda masuk ke Amerika dengan modal yang dibatasi pemerintah Jepang: cuma 250 ribu
@@ -46,7 +50,8 @@ bermasalah di jalan bebas hambatan Amerika. [S27] Menurut cerita yang sama, yang
 minat pembeli adalah Super Cub, motor kecil seharga 295 dolar, yang memang ikut dibawa sebagai
 salah satu dari tiga model. [S26] [S28] Honda lalu mengikuti apa yang dibeli pasar. Menurut
 satu catatan, pada periode 1965 sampai 1966, penjualan mereka di Amerika mencapai sekitar 267
-ribu unit. [S30]
+ribu unit. [S30] Pelajarannya: anggap rencana kalian sebagai dugaan. Lihat apa yang benar-benar
+dibeli pelanggan, lalu sesuaikan.
 
 ## SHORT 5 | Gagal berkali-kali tidak membuat kalian sukses. Ini yang membuat beda
 Bagian: 5. Real case modern · 96 kata · ~41 dtk

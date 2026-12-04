@@ -13,7 +13,9 @@ insinyur, gagal wawancara, lalu pulang dan bikin motor sendiri. [S12] Cerita itu
 sejarah resmi Honda maupun ensiklopedia yang saya cek. Tapi Toyota memang pernah menolak Honda.
 Yang ditolak bukan orangnya, melainkan produknya. Dari 50 piston ring buatan pabriknya yang
 diuji Toyota, cuma 3 yang lolos. [S5] Reaksinya: di usia sekitar 30 tahun, sebagai pemilik
-pabrik, ia duduk di kelas malam untuk belajar kenapa produknya gagal. [S6]
+pabrik, ia duduk di kelas malam untuk belajar kenapa produknya gagal. [S6] Pelajarannya: cerita
+sukses yang viral sering dipotong bagian pentingnya. Sebelum kalian meniru seseorang, cari tahu
+dulu apa yang sebenarnya ia lakukan.
 [/SHORT 1]
 
 Dan apa yang terjadi setelah itu adalah alasan kenapa nama Honda sekarang ada di jalanan
@@ -59,7 +61,8 @@ tidak memenuhi standar. Itu yang dialami Soichiro Honda dengan piston ring buata
 yang diuji Toyota, cuma 3 yang lolos. [S5] Reaksinya tidak biasa. Di usia sekitar 30 tahun,
 sudah jadi pemilik pabrik, ia duduk di kelas malam sekolah teknik untuk belajar metalurgi. Tanpa
 ijazah, cuma untuk paham kenapa produknya gagal. [S6] Beberapa tahun kemudian, Toyota jadi
-pelanggannya. [S7]
+pelanggannya. [S7] Pelajarannya: anggap penolakan pelanggan sebagai data. Cari tahu persis apa
+yang kurang, lalu perbaiki di situ.
 [/SHORT 2]
 
 Sekitar tahun 1941, pabriknya sudah bisa memproduksi massal piston ring yang diterima Toyota.
@@ -109,8 +112,9 @@ Soichiro Honda jago bikin mesin, tapi bukan jago jualan. Tahun 1949, ia bertemu 
 dan Fujisawa masuk mengurus uang dan penjualan. [S16] Langkah Fujisawa yang paling terkenal
 terjadi tahun 1952. Ia menulis surat ke lebih dari 50 ribu toko sepeda di seluruh Jepang,
 menawarkan mesin Honda. Hasilnya, terbentuk jaringan sekitar 15 ribu toko. [S17] Pembagian
-tugasnya jelas: Honda di pabrik, Fujisawa di pasar. Kalau kalian jago bikin produk tapi
-lemah di penjualan, cari orang yang menutup kekurangan itu.
+tugasnya jelas: Honda di pabrik, Fujisawa di pasar. Pelajarannya: kalau kalian jago bikin
+produk tapi lemah di penjualan, cari orang yang menutup kekurangan itu, dan bagi perannya
+sejelas Honda dan Fujisawa.
 [/SHORT 3]
 
 ## 4. Langkah yang membuatnya besar
@@ -142,7 +146,8 @@ bermasalah di jalan bebas hambatan Amerika. [S27] Menurut cerita yang sama, yang
 minat pembeli adalah Super Cub, motor kecil seharga 295 dolar, yang memang ikut dibawa sebagai
 salah satu dari tiga model. [S26] [S28] Honda lalu mengikuti apa yang dibeli pasar. Menurut
 satu catatan, pada periode 1965 sampai 1966, penjualan mereka di Amerika mencapai sekitar 267
-ribu unit. [S30]
+ribu unit. [S30] Pelajarannya: anggap rencana kalian sebagai dugaan. Lihat apa yang benar-benar
+dibeli pelanggan, lalu sesuaikan.
 [/SHORT 4]
 
 Cerita Amerika ini sampai jadi bahan perdebatan di dunia akademik, dengan sebutan "Honda

@@ -48,6 +48,9 @@ sinilah..."). Setiap bagian ditutup dengan alasan untuk tetap menonton bagian be
   - Hindari rujukan ke belakang di 15 kata pertama: *tadi, nah, karena itu, makanya, seperti
     yang, sebelumnya, jadi*.
   - Kalimat terakhirnya menutup ide, bukan menggantung ke bagian berikutnya.
+  - Blok ditutup dengan satu kalimat "Pelajarannya: ..." yang bisa langsung dipakai penonton.
+    Pelajaran tiap Short berbeda satu sama lain. Short di bagian real case boleh ditutup dengan
+    langkah praktis.
   - Sebarkan blok-blok ini: minimal satu di bagian 0–2, satu di 3–4, dan satu di bagian 5.
 - `[VISUAL: ...]`: saran B-roll, foto arsip, grafik, atau teks di layar untuk editor.
 - `[Sn]`: rujukan ke baris Sn di `factcheck.md`. Penanda tidak diucapkan.
