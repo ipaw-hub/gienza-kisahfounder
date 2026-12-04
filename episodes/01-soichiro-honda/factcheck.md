@@ -60,7 +60,8 @@ Status: terverifikasi | diperdebatkan | mitos
 ## Mitos populer yang dibantah di script
 
 - "Honda ditolak kerja di Toyota" [S12]. Yang terjadi: produknya ditolak (3 dari 50 lolos) [S5],
-  lalu Toyota jadi pelanggan sekaligus pemegang saham [S7][S8].
+  lalu Toyota jadi pelanggannya [S7]. Toyota kemudian juga memegang saham perusahaannya, di bawah
+  kendali pemerintah masa perang, dan Honda diturunkan dari jabatan presiden [S8].
 - "Honda menjual perusahaannya ke Toyota". Yang dijual adalah Tokai Seiki, bukan Honda Motor [S11].
 - "Bangkrut berkali-kali". Yang benar, dua kali nyaris bangkrut [S19].
 - "Sukses adalah 99% kegagalan" sebagai kutipan Honda: sumbernya tidak jelas [S36].
